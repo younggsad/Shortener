@@ -1,3 +1,4 @@
+// Package main запускает HTTP-сервер сокращателя ссылок.
 package main
 
 import (
@@ -7,7 +8,7 @@ import (
 	"time"
 )
 
-func health(w http.ResponseWriter, r *http.Request) {
+func health(w http.ResponseWriter, _ *http.Request) {
 	if _, err := w.Write([]byte("ok")); err != nil {
 		slog.Error("write response", "error", err)
 	}

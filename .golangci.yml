@@ -1,0 +1,12 @@
+version: "2"
+linters:
+  enable:
+    - bodyclose
+    - errorlint
+    - gosec
+    - misspell
+    - revive
+formatters:
+  enable:
+    - gofmt
+    - goimports
