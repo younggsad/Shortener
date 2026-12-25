@@ -1,3 +1,4 @@
+// Package main запускает HTTP-сервер сокращателя ссылок.
 package main
 
 import (
