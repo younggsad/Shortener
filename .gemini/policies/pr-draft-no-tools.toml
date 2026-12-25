@@ -1,0 +1,5 @@
+# PR drafting must not use any tools: the diff is passed in the prompt.
+[[rule]]
+toolName = "*"
+decision = "deny"
+priority = 999
