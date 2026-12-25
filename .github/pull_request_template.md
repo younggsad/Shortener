@@ -1,11 +1,11 @@
-## Что сделано
+## What
 
-## Зачем
+## Why
 
-## Как проверить
+## How to test
 
-## Чек-лист
+## Checklist
 
-- [ ] gofmt и go vet проходят
-- [ ] тесты проходят
-- [ ] нет секретов в коде
+- [ ] Linter passes
+- [ ] Tests pass
+- [ ] No secrets in the code
